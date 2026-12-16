@@ -2397,17 +2397,3 @@ show();
 
 </body>
 </html>
-'''
-
-output = Path("index.html")
-output.write_text(html, encoding="utf-8")
-
-print("Academic website generated successfully.")
-print(f"File: {output.resolve()}")
-print(f"Size: {output.stat().st_size / 1024:.1f} KB")
-
-try:
-    from google.colab import files
-    files.download("index.html")
-except ImportError:
-    print("Open index.html in your browser to preview the website.")
