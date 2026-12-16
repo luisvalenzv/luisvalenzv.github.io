@@ -1,97 +1,122 @@
-<!DOCTYPE html>
+from pathlib import Path
+html = r'''<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luis Valenzuela Villa | Researcher</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #f0f7ff, #ffffff);
-            color: #16324f;
-            max-width: 850px;
-            margin: 80px auto;
-            padding: 30px;
-            line-height: 1.7;
-        }
-
-        h1 {
-            font-size: 42px;
-            margin-bottom: 5px;
-        }
-
-        h2 {
-            margin-top: 40px;
-            color: #14588a;
-        }
-
-        a {
-            color: #006da8;
-            text-decoration: none;
-        }
-
-        .subtitle {
-            font-size: 21px;
-            color: #426987;
-        }
-
-        .tag {
-            display: inline-block;
-            background: #e1effc;
-            padding: 6px 14px;
-            border-radius: 20px;
-            margin: 4px;
-            font-size: 14px;
-        }
-    </style>
-</head>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luis Valenzuela Villa | Computational biology & AI</title>
+<meta name="description" content="Luis Valenzuela Villa, Inria Chile. Computational biology, environmental AI, marine microbiomes and health forecasting. Research, publications, teaching and supervision.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#293e50;background:white;font:17px/1.64 system-ui,-apple-system,sans-serif}a,button{color:#006b79;text-underline-offset:4px}a:hover,button:hover{color:#173251;text-decoration:underline}button{border:none;background:none;font:inherit;cursor:pointer;padding:0}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #63baca;outline-offset:4px}
+header{border-bottom:1px solid #dce5ea}nav,.wrap,footer{width:min(1150px,92%);margin:auto}nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:15px;flex-wrap:wrap}nav a{padding:23px 0 20px;border-bottom:3px solid transparent;color:#485966;text-decoration:none;font-weight:550}nav a:first-child{font-weight:750;font-size:18px;margin-right:auto;color:#162f46}nav a[aria-current]{border-color:#008391;color:#006b79}
+.wrap{display:grid;grid-template-columns:226px minmax(0,800px);gap:clamp(36px,6vw,96px);padding:48px 0 70px}aside{font-size:14px;align-self:start;position:sticky;top:25px}aside svg{width:156px;display:block}aside h2{font-size:19px;line-height:1.3;margin:19px 0 7px;border:0;padding:0}aside p{margin:0 0 16px;color:#526574}aside a{display:block;text-decoration:none;margin:8px 0}aside i{display:inline-block;font:600 12px/1.4 system-ui;width:26px;color:#52717c}h1,h2,h3{color:#17334b;line-height:1.22;letter-spacing:-.025em}h1{font: bold clamp(35px,4vw,47px)/1.12 Georgia,serif;margin:0 0 20px;letter-spacing:-.035em}h2{font-size:23px;margin:34px 0 14px;border-bottom:1px solid #d9e5e8;padding-bottom:10px}h3{font-size:18px;margin:0 0 5px}p{margin:0 0 16px}.lead{font:22px/1.5 Georgia,serif;color:#284b63}.eyebrow{font-size:12px;font-weight:750;letter-spacing:.14em;color:#00717b;text-transform:uppercase;margin-bottom:12px}.row{display:grid;grid-template-columns:100px 1fr;gap:12px;border-bottom:1px solid #e1e9ed;padding:16px 0}.row:last-child{border:0}.row p,.meta{margin:4px 0;color:#526574;font-size:15px}.year{color:#006b79;font-weight:650;font-size:14px}.paper{padding:19px 0;border-bottom:1px solid #dbe6eb}.paper h3{font-size:19px;line-height:1.38}.paper a{text-decoration:none}.paper p{margin:5px 0;font-size:15px}.paper small{font-size:13px;color:#526574}.paper button{margin-left:18px;font-size:14px}.tools{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}.tools button[aria-pressed=true]{text-decoration:underline;text-decoration-thickness:2px}footer{border-top:1px solid #ddd;padding:23px 0;font-size:13px;color:#60707c}summary{cursor:pointer;color:#006b79}details{margin:18px 0}main{min-width:0}article{break-inside:avoid}main a{overflow-wrap:anywhere}section[hidden]{display:none}
+@media(max-width:880px){nav{gap:5px 19px;padding:10px 0}nav a{padding:5px 0;font-size:14px}nav a:first-child{width:100%}.wrap{display:block;padding:22px 0}aside{position:static;border-bottom:1px solid #dae6e9;padding-bottom:17px;margin-bottom:27px}aside svg{float:left;width:80px;margin:0 17px 12px 0}aside h2{margin:0 0 5px}aside p{margin:0 0 10px}.links{clear:both;display:flex;flex-wrap:wrap;gap:6px 15px}.links a{margin:0}.links i{display:none}.row{grid-template-columns:1fr;gap:3px}body{font-size:16px}.lead{font-size:20px}}
+@media print{header,footer,button,.tools,aside svg,details{display:none!important}.wrap{display:block;width:100%;padding:0}aside{position:static}aside h2{font-size:25px}.links a{display:inline;margin-right:10px}section[hidden],section,.paper[hidden]{display:block!important}section{margin-top:26px}h1{font-size:25px}h2{font-size:18px}body,.row p,.paper p,.meta,.lead{font:11pt/1.32 Georgia,serif}.row,.paper{padding:7px 0}h1,h2,h3{break-after:avoid}a{text-decoration:none;color:#19364b}#about{display:none!important}}
+</style></head>
 <body>
-
-    <h1>Luis Valenzuela Villa, PhD</h1>
-
-    <div class="subtitle">
-        Postdoctoral Researcher · Inria Chile
-    </div>
-
-    <h2>About me</h2>
-
-    <p>
-        I am a computational biologist and AI researcher
-        working at the intersection of artificial intelligence,
-        environmental modelling and human health.
-    </p>
-
-    <p>
-        My research explores foundation models, multimodal
-        learning and predictive world models to understand
-        complex biological and environmental systems.
-    </p>
-
-    <h2>Research Interests</h2>
-
-    <span class="tag">Foundation Models</span>
-    <span class="tag">AI for Science</span>
-    <span class="tag">Genomics</span>
-    <span class="tag">Environmental AI</span>
-    <span class="tag">World Models</span>
-    <span class="tag">Computational Biology</span>
-    <span class="tag">Bayesian Statistics</span>
-    <span class="tag">Healthcare AI</span>
-
-    <h2>Contact</h2>
-
-    <p>
-        Santiago, Chile<br>
-        <a href="mailto:luis.valenzuela@inria.cl">
-            luis.valenzuela@inria.cl
-        </a>
-        <br>
-        <a href="https://github.com/luisvalenzv">
-            GitHub
-        </a>
-    </p>
-
-</body>
-</html>
+<header><nav aria-label="Main"><a href="#about">Luis Valenzuela Villa</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#mentoring">Supervision</a><a href="#cv">CV</a></nav></header>
+<div class="wrap"><aside>
+<svg viewBox="0 0 160 160" aria-hidden="true"><defs><clipPath id="circle"><circle cx="80" cy="80" r="74"/></clipPath><pattern id="waves" width="160" height="7" patternUnits="userSpaceOnUse"><path d="M-5 5 Q20 -1 40 4 T80 4 T120 4 T165 4" fill="none" stroke="#39949a" stroke-width="1"/></pattern></defs><circle cx="80" cy="80" r="79" fill="white" stroke="#c6dfe2"/><g clip-path="url(#circle)"><circle cx="80" cy="80" r="74" fill="#e6f4f4"/><path d="M0 98 Q33 80 74 105 T160 90V160H0" fill="#bcdfdf"/><path d="M0 98 Q33 80 74 105 T160 90V160H0" fill="url(#waves)"/><text x="78" y="89" text-anchor="middle" font-family="Georgia,serif" font-size="57" fill="#143b53">LV</text></g></svg>
+<h2>Luis Valenzuela Villa</h2><p>PhD · Molecular Biotechnology<br>Postdoctoral Researcher<br>Inria Chile · Santiago, Chile</p>
+<div class="links"><a href="mailto:luis.valenzuela@inria.cl"><i>✉</i>Email</a><a href="https://orcid.org/0000-0002-4435-5271"><i>iD</i>ORCID</a><a href="https://github.com/luisvalenzv"><i>&lt;/&gt;</i>GitHub</a><a href="https://oceania.inria.cl/"><i>≈</i>OcéanIA</a><a href="#cv"><i>▤</i>Academic CV</a></div></aside>
+<main>
+<section id="about"><div class="eyebrow">Computational biology · Environmental AI</div>
+<h1>Luis Valenzuela Villa, PhD</h1>
+<p class="lead">I study what DNA and protein sequences can tell us about marine ecosystems, and how environmental observations can help hospitals anticipate respiratory demand.</p>
+<p>I am a postdoctoral researcher at <a href="https://www.inria.cl/">Inria Chile</a>. In the <a href="https://oceania.inria.cl/">OcéanIA</a> project, I use metagenomic and metatranscriptomic data to investigate how plankton communities respond to their environment.</p>
+<p>A recurring question in my work is whether a model trained in one setting will still be useful in another. I compare foundation models with statistical methods and test them on unfamiliar gene families, sampling sites and time periods.</p>
+<p>I earned my PhD in Molecular Biotechnology at Universidad de Chile, where I also teach graduate students Bayesian statistics, machine learning and deep learning.</p>
+<h2>Selected work</h2><div id="highlights"></div><p><a href="#publications">Browse publications and conference contributions →</a></p>
+<h2>Contact</h2><p>For research collaborations and student projects, contact me at <a href="mailto:luis.valenzuela@inria.cl">luis.valenzuela@inria.cl</a>.</p></section>
+<section id="research"><h1>Research</h1>
+<h2>Marine microbiomes and environmental change</h2><p>In OcéanIA, I investigate how ocean conditions relate to the distribution and activity of plankton. I work with genomic and protein language models, symbolic regression and environmental observations. In Antarctic metagenomes, I compare DNA, protein and structure-aware representations on genes with known and unknown functions.</p>
+<p><a href="https://oceania.inria.cl/">OcéanIA</a> · <a href="https://mofomo.inria.cl/">MOFOMO</a></p>
+<h2>Multimodal datasets and transferable models</h2><p>Planktonzilla brings together plankton images, taxonomy and environmental metadata across imaging systems. I am interested in what happens when the instrument, region or taxonomic composition changes, and how simpler baselines compare with large pretrained models.</p>
+<p><a href="https://github.com/Inria-Chile/planktonzilla">Planktonzilla code</a> · <a href="https://huggingface.co/datasets/project-oceania/planktonzilla-17M">Dataset on Hugging Face</a></p>
+<h2>Ocean dynamics</h2><p>I study whether learning to predict latent states with joint embedding predictive architectures (JEPA) helps forecast ocean variables. I compare these representations with persistence and autoregressive models across forecast horizons.</p>
+<h2>AI for health</h2><p>My earlier work addressed breast cancer biomarkers, newborn screening for phenylketonuria and multimodal data on ageing. In AERIS, a research project on respiratory demand, I ask whether air quality and satellite data improve hospital forecasts beyond recent visits, weather and calendar patterns.</p></section>
+<section id="publications"><h1>Publications &amp; contributions</h1><p>Journal publications, conference contributions and research reports. Select a title to open its source.</p><div class="tools" id="filters"></div><div id="papers"></div>
+<details open><summary>Additional HAL record</summary><p id="extra"><a href="https://hal.science/hal-05622386v1">HAL · hal-05622386v1 ↗</a></p></details></section>
+<section id="talks"><h1>Talks &amp; posters</h1><div id="events"></div></section>
+<section id="teaching"><h1>Teaching</h1><p>I teach statistical reasoning and machine learning through applications in biology and medicine, from Bayesian updating to the analysis of high-dimensional sequencing data.</p><h2>Courses taught</h2><div id="courses"></div><h2>Graduate lectures and practical sessions</h2><div id="lectures"></div><h2>Short courses and workshops</h2><div id="short"></div></section>
+<section id="mentoring"><h1>Student supervision</h1><h2>Theses and degree projects</h2><div id="theses"></div><h2>Internships and research placements</h2><div id="interns"></div></section>
+<section id="cv"><h1>Curriculum vitae</h1><p><button onclick="window.print()">Print academic CV or save as PDF ↗</button></p><h2>Research appointments</h2><div id="jobs"></div><h2>Education</h2><div id="education"></div><h2>Awards and fellowships</h2><div id="awards"></div><p><a href="#teaching">Teaching</a> · <a href="#mentoring">Supervision</a> · <a href="#publications">Publications</a></p></section>
+</main></div><footer>Luis Valenzuela Villa · Santiago, Chile · <a href="https://orcid.org/0000-0002-4435-5271">ORCID 0000-0002-4435-5271</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+const rows=(id,list)=>el(id).innerHTML=list.map(([y,t,s])=>'<article class="row"><span class="year">'+y+'</span><div><h3>'+t+'</h3><p>'+s+'</p></div></article>').join('');
+// Edit each entry as [year, title, description].
+rows('highlights',[
+['2026','<a href="#talks">Environmental predictability in Antarctic metagenomes</a>','NeurIPS affinity group · Sydney, Australia'],
+['2026','<a href="https://hal.science/hal-05878995v1">When does preprocessing help tabular foundation models?</a>','SIMBig · Environmental microbiomes · Equal contribution'],
+['2026','<a href="https://hal.science/hal-05621003v1">Planktonzilla: a multimodal dataset for plankton research</a>','Inria Chile · Research report and open dataset']]);
+rows('events',[
+['2026','Environmental Predictability in Antarctic Metagenomes: DNA, Protein, and Structure-Aware Representations','NeurIPS affinity group · Poster · Sydney, Australia · L. Valenzuela, L. Martí and N. Sánchez-Pi.'],
+['2026','Do TFMs Reduce the Need for Statistical Preprocessing in Small-Sample Excess-Zero Environmental Microbiome Data?','SIMBig · Applied Machine Learning for Society · Arequipa, Peru · Co-first author.'],
+['2026','From k-mers to Genomic Foundation Models: Benchmarking COX1 Taxonomy under Extreme Class Imbalance','ICLR workshop · Rio de Janeiro, Brazil · L. Valenzuela, S. Aguilera Madrid, L. Martí and N. Sánchez-Pi.'],
+['2025','Language model embeddings for the biological carbon pump','IEEE ICPRS · Best Poster Award.'],
+['2024','Discovering equations governing global bacterioplankton communities','Microbial Frontiers Symposium · Oral presentation · Chile · L. Valenzuela, J. Vásquez, L. Martí and N. Sánchez-Pi.'],
+['2021','Machine learning approaches for diagnosis of phenylketonuria and biomarker discovery','First Chilean ISCB Student Council Symposium · Best Oral Presentation.'],
+['2017','Network analysis and functional enrichment to identify therapeutic targets for breast cancer','BIOMATH · Oral presentation · South Africa · L. Valenzuela Villa and R. Assar.']]);
+rows('courses',[
+['2018–2026','Advanced Biostatistics','Universidad San Sebastián · Faculty of Medicine and Science · Course instructor.'],
+['2021','Machine Learning','Universidad de Chile · Faculty of Sciences, Graduate School.'],
+['2021','Deep Learning for Bioinformatics','Omics Lab · Professional training advertised through RedBionova.'],
+['2017','Statistical and Functional Analysis of Omics Data in R','Universidad de Chile · Faculty of Sciences, Graduate School.']]);
+rows('lectures',[
+['2015–2026','Applied Statistics','Universidad de Chile · Faculty of Sciences, Graduate School. Bayesian statistics, machine learning and deep learning.'],
+['2016–2018','Bioinformatics I','Universidad de Chile · Faculty of Medicine. Multivariate analysis, genomics, sequencing, transcriptomics, functional enrichment and gene regulatory networks.'],
+['2015–2016','Biostatistics I and II','Universidad de Chile · Faculty of Medicine. Hypothesis testing, RNA-seq, ChIP-seq, microarrays and statistical inference in R.']]);
+rows('short',[['2019','Bioinformatics workshop','Universidad Austral de Chile.'],['2018–2020','Intensive bioinformatics courses','Omics Lab · Training in computational approaches to biological data.']]);
+rows('theses',[
+['2020','Mariana Barreto Yassir','MSc in Genetics · Universidad de Chile. Histone modifications at crossover sites during mouse meiosis. Co-supervisor with Marcia Manterola.'],
+['2020','Nicole Díaz Valdivia','Biochemistry · Universidad San Sebastián. Intestinal transcriptome and microbiome responses to dietary change in zebrafish. Co-supervisor with Pilar Ulloa.'],
+['2019','Sebastián Pacheco Acosta','Biochemistry · Universidad San Sebastián. Comparing intestinal transcriptomes of zebrafish with different growth rates on a soybean-based diet. Co-supervisor with Pilar Ulloa.']]);
+rows('interns',[
+['2025','Camila Reyes','Universidad de Chile · Deep learning for microbiome function.'],
+['2025','Lilly Guevara','Universidad Técnica Federico Santa María · Pretrained protein language models for microbiome research.'],
+['2024','Melanie Peña Torres','Universidad de Chile · Topological data analysis of global plankton communities and climate change.'],
+['2024','Diego Millar Coronado','Universidad Austral de Chile · Optimal transport for generating and characterizing omics data.'],
+['2024','Sebastián S.','Universidad de Chile · Generating genomes and metagenomes with AI.'],
+['2024','José Vásquez Bastías','Universidad Autónoma de Chile · Discovering equations governing environmental variables and global plankton.'],
+['2023–2024','Nahuel Pilquinao','Universidad de Chile · Research placement on AI for ocean and global plankton communities.'],
+['2020','Wilson Elías Castillo Inaipil','Universidad de Chile · Transcriptome and microbiome analysis in R.']]);
+rows('jobs',[
+['2022–present','Postdoctoral Researcher · Inria Chile','OcéanIA · Explainable AI, environmental associations and genomic and protein language models for marine microbiomes.'],
+['2020–2021','Researcher · INTA, Universidad de Chile','Organized a decade of newborn screening records and applied machine learning to phenylketonuria research.'],
+['2020','Machine Learning Consultant · GERO','Universidad de Chile · Integrated clinical, psychological, socioeconomic and microbiome data for research on ageing.'],
+['2016–2019','Doctoral Research · Universidad de Chile','Glucose repression and Mig1 regulation in <em>Xanthophyllomyces dendrorhous</em> using RNA-seq, ChIP-seq and statistical analysis.'],
+['2014–2018','Research Collaborator · Universidad de Chile','Faculty of Medicine · Network analysis and functional enrichment for breast cancer biomarkers and therapeutic targets.'],
+['Industry','Founder · Omics Lab SpA','Statistical consulting, bioinformatics and professional training.']]);
+rows('education',[['2020','Diploma in Artificial Intelligence','Universidad de Chile'],['2014–2019','PhD in Molecular Biotechnology','Universidad de Chile'],['2018–2019','Diploma in Software Development','Duoc UC'],['2009–2013','Molecular Biotechnology Engineering','Universidad de Chile · Professional degree']]);
+rows('awards',[['2025','Best Poster Award','IEEE ICPRS · Biological carbon pump research.'],['2021','Best Oral Presentation','First Chilean ISCB Student Council Symposium.'],['2020','Dr. Abraham Stekel Fellowship','INTA–Nestlé · Young researchers.'],['Doctoral','Doctoral funding and internship scholarship','Faculty of Sciences and Centre for Biotechnology, Universidad de Chile · Training in mathematical modelling and bioinformatics at Institut Pasteur.'],['Undergrad.','Bicentenario Scholarship','Undergraduate studies.']]);
+// Year, publication type, title, authors, source, DOI or HAL ID
+const pubs=[
+[2026,'Conference','Do TFMs Reduce the Need for Statistical Preprocessing in Small-Sample Excess-Zero Environmental Microbiome Data?','O. Orellana, L. Valenzuela, L. Martí, G. Chauvin, R. Enaud, L. Delhaes & M. Avalos-Fernandez','SIMBig · Arequipa, Peru · Orellana and Valenzuela contributed equally','hal-05878995v1'],
+[2026,'Conference','Microbiomes Under Anthropogenic Pressure: An Integrated One Health Data Analysis Pipeline','O. Orellana, G. Chauvin, L. Valenzuela, L. Martí, R. Enaud et al.','CIBB · Rome, Italy','hal-05750144v1'],
+[2026,'Conference','Les microbiomes sous pression anthropique : vers un pipeline statistique d’analyse de données environnementales','M. Avalos, O. Orellana, G. Chauvin, L. Valenzuela, L. Martí et al.','RDV EcoHealth de Nouvelle-Aquitaine · Pessac, France','hal-05750265v1'],
+[2026,'Report','Planktonzilla: Multimodal dataset and models for understanding plankton ecosystems','A. G. Contreras Montanares, L. Valenzuela, L. Martí & N. Sánchez-Pi','Inria Chile Research Center · arXiv:2606.00080','hal-05621003v1'],
+[2025,'Conference','A Comparative Analysis of Language Model Embeddings from Genes and Proteins Involved in the Biological Carbon Pump','L. Valenzuela, C. Reyes, L. Martí & N. Sánchez-Pi','IEEE ICPRS, 1–7','10.1109/ICPRS66293.2025.11302855'],
+[2024,'Report','Preliminary Results Towards Decoding Planktonic Life via Symbolic Regression','L. Valenzuela, L. Martí & N. Sánchez-Pi','HAL research archive','hal-04784266'],
+[2024,'Journal','Identification of Single-Nucleotide Polymorphisms in Differentially Expressed Genes Favoring Soybean Meal Tolerance in Higher-Growth Zebrafish (Danio rerio)','P. E. Ulloa, F. Jilberto, N. Lam, G. Rincón, L. Valenzuela, V. Cordova-Alarcón, A. J. Hernández, P. Dantagnan, M. C. Ravanal, S. Elgueta & C. Araneda','Marine Biotechnology 26(4), 754–765','10.1007/s10126-024-10343-7'],
+[2021,'Journal','Intestinal Transcriptome Analysis Reveals Enrichment of Genes Associated with Immune and Lipid Mechanisms, Favoring Soybean Meal Tolerance in High-Growth Zebrafish (Danio rerio)','L. Valenzuela, S. Pacheco, G. Rincón, L. Pavez, N. Lam, A. J. Hernández, P. Dantagnan, F. González, F. Jilberto, M. C. Ravanal, C. Ramos, H. Garcia, C. Araneda & P. E. Ulloa','Genes 12(5), 700','10.3390/genes12050700'],
+[2018,'Journal','Using network and functional enrichment clustering analyses to find therapeutic targets for breast cancer: The role of cyclin-dependent kinase 2','L. Valenzuela & R. Assar','Mathematical Methods in the Applied Sciences 41(18), 8514–8527','10.1002/mma.4788'],
+[2015,'Journal','Finding new breast cancer bio-markers to improve classification and therapeutic targets: application in Chilean women','L. Valenzuela & R. Assar','Maturitas 81(1), 129','10.1016/j.maturitas.2015.02.094']];
+for(const type of ['All','Journal','Conference','Report']){
+const b=document.createElement('button');b.textContent=type;b.setAttribute('aria-pressed',type==='All');
+b.onclick=()=>{for(const x of el('filters').children)x.setAttribute('aria-pressed',x===b);for(const x of el('papers').children)x.hidden=type!=='All'&&x.dataset.type!==type;el('extra').parentElement.hidden=type!=='All'};el('filters').append(b)}
+for(const [year,type,title,authors,source,id] of pubs){
+const url=(id.startsWith('hal-')?'https://hal.science/':'https://doi.org/')+id;
+const p=document.createElement('article');p.className='paper';p.dataset.type=type;
+p.innerHTML='<small>'+year+' · '+type+'</small><h3><a href="'+url+'">'+title+'</a></h3><p>'+authors.replace('L. Valenzuela','<strong>L. Valenzuela</strong>')+'</p><p class="meta">'+source+'</p><small><a href="'+url+'">'+id+' ↗</a></small>';
+const b=document.createElement('button');b.textContent='Copy citation';b.onclick=async()=>{const t=authors+' ('+year+'). '+title+' '+source+'. '+url;try{await navigator.clipboard.writeText(t);b.textContent='Copied';setTimeout(()=>b.textContent='Copy citation',1800)}catch{prompt('Copy citation:',t)}};p.append(b);el('papers').append(p)}
+function show(){const id=document.querySelector('main section[id="'+(location.hash.slice(1).replace(/[^a-z]/g,'')||'about')+'"]')?.id||'about';for(const s of document.querySelectorAll('main section'))s.hidden=s.id!==id;for(const l of document.querySelectorAll('nav a')){if(l.hash==='#'+id)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current')}document.title=el(id).querySelector('h1').textContent+(id==='about'?'':' | Luis Valenzuela Villa');window.scrollTo(0,0)}
+window.addEventListener('hashchange',show);show();
+</script></body></html>
+'''
+Path('index.html').write_text(html, encoding='utf-8')
+try:
+    from google.colab import files
+    files.download('index.html')
+except ImportError:
+    print(Path('index.html').resolve())
